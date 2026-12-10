@@ -150,8 +150,7 @@ document.addEventListener("DOMContentLoaded", () => {
         throw new Error("Request failed");
       }
 
-      formFeedback.textContent =
-        "Message sent successfully to Krishnan! (First-time setup: check your inbox to activate FormSubmit.)";
+      formFeedback.textContent = "Message sent successfully!";
       contactForm.reset();
     } catch {
       formFeedback.textContent =
